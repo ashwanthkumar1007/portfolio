@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashwanth Kumar | AI/ML Engineer</title>
+    <meta name="description" content="AI/ML Engineer specializing in LLM applications, RAG pipelines, and multi-agent systems. 3+ years building production-grade GenAI solutions.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%230a0a0f'/%3E%3Ctext x='50' y='70' font-family='system-ui' font-size='65' font-weight='700' fill='%2364ffda' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">AK<span class="logo-dot">.</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="Ashwanth_Alagesan_Resume.pdf" class="nav-resume-btn" target="_blank">Resume</a></li>
+            </ul>
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <p class="hero-greeting fade-in">Hi, my name is</p>
+            <h1 class="hero-name fade-in">Ashwanth Kumar Alagesan.</h1>
+            <h2 class="hero-tagline fade-in">I build intelligent AI systems at scale.</h2>
+            <p class="hero-description fade-in">
+                AI/ML Engineer specializing in LLM applications, RAG pipelines, and multi-agent systems.
+                Currently designing and shipping production-grade GenAI solutions at
+                <a href="https://www.magna.com" target="_blank" rel="noopener">Magna International</a>,
+                serving 170,000+ employees worldwide.
+            </p>
+            <div class="hero-cta fade-in">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-decoration" aria-hidden="true">
+            <div class="decoration-circle"></div>
+            <div class="decoration-circle"></div>
+            <div class="decoration-circle"></div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <h2 class="section-title reveal"><span class="section-number">01.</span> About Me</h2>
+        <div class="about-content reveal">
+            <div class="about-text">
+                <p>
+                    I'm an AI/ML Engineer with 3+ years of experience building and deploying
+                    production-grade GenAI solutions. I specialize in LLM applications, RAG pipelines,
+                    and multi-agent systems &mdash; designing AI platforms that operate at enterprise scale.
+                </p>
+                <p>
+                    At <strong>Magna International</strong>, I've designed and shipped AI systems used by
+                    170,000+ employees at a Fortune 500 manufacturer &mdash; including an enterprise RAG chatbot,
+                    a real-time agentic data layer, and a predictive maintenance platform that reduced
+                    equipment downtime by 30%.
+                </p>
+                <p>
+                    I'm experienced across the full GenAI stack &mdash; from LangChain and LangGraph to vector
+                    databases and cloud deployment on AWS, Azure, and GCP. I'm passionate about building
+                    AI systems that are not just technically sound, but genuinely useful at scale.
+                </p>
+            </div>
+            <div class="about-highlights">
+                <div class="highlight-card">
+                    <span class="highlight-number">170K+</span>
+                    <span class="highlight-label">Users Served</span>
+                </div>
+                <div class="highlight-card">
+                    <span class="highlight-number">30%</span>
+                    <span class="highlight-label">Downtime Reduced</span>
+                </div>
+                <div class="highlight-card">
+                    <span class="highlight-number">16</span>
+                    <span class="highlight-label">Factories Deployed</span>
+                </div>
+                <div class="highlight-card">
+                    <span class="highlight-number">3+</span>
+                    <span class="highlight-label">Years Experience</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section">
+        <h2 class="section-title reveal"><span class="section-number">02.</span> Experience</h2>
+        <div class="timeline">
+            <div class="timeline-item reveal">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <div>
+                            <h3>AI Engineer</h3>
+                            <h4><a href="https://www.magna.com" target="_blank" rel="noopener">Magna International</a></h4>
+                        </div>
+                        <div class="timeline-meta">
+                            <span class="timeline-date">May 2023 &mdash; Present</span>
+                            <span class="timeline-location">Troy, Michigan</span>
+                        </div>
+                    </div>
+                    <ul class="timeline-details">
+                        <li>Led end-to-end design and deployment of an LLM-powered RAG system for predictive equipment maintenance across <strong>16 factories</strong>, reducing equipment downtime by <strong>30%</strong> and enabling proactive fault detection from real-time sensor and error-code data.</li>
+                        <li>Engineered hybrid search pipeline (pgvector semantic search + BM25 lexical search) for fault code and error code retrieval, directly improving precision and recall of the predictive maintenance system across all factory deployments.</li>
+                        <li>Solely designed and shipped a global enterprise AI chat platform serving <strong>170,000+ employees</strong> across multiple regions, integrating market intelligence LLMs, web search, and internal AI tools to reduce manual research workflows org-wide.</li>
+                        <li>Led development of a permission-aware HR AI chatbot serving <strong>5,000+ employees</strong>, built on SharePoint-grounded RAG with Docling extraction, hybrid chunking, and Redis semantic caching &mdash; reducing LLM token usage by <strong>40%</strong>.</li>
+                        <li>Developed a LangGraph ReAct agent connecting <strong>2 enterprise databases</strong>, improving data access speeds by <strong>85%</strong>; benchmarked GPT-4 vs. Gemma 2B across latency, accuracy, and cost.</li>
+                        <li>Designed and deployed an org-wide multi-agent orchestration system with delegation logic, fallback handling, and structured task execution.</li>
+                        <li>Led cross-functional delivery across data engineers, solution architects, and business stakeholders &mdash; defining data schemas, API contracts, and delivery milestones for all AI systems shipped to production.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="timeline-item reveal">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <div>
+                            <h3>Software Engineer</h3>
+                            <h4><a href="https://www.cognizant.com" target="_blank" rel="noopener">Cognizant Technology Solutions</a></h4>
+                        </div>
+                        <div class="timeline-meta">
+                            <span class="timeline-date">Mar 2021 &mdash; Jul 2022</span>
+                            <span class="timeline-location">Chennai, India</span>
+                        </div>
+                    </div>
+                    <ul class="timeline-details">
+                        <li>Led full-stack development of pension disbursement platform within a microservices architecture, building Angular front-end modules and Spring Boot back-end services with MySQL persistence.</li>
+                        <li>Designed and implemented RESTful microservice APIs in Java Spring Boot &mdash; including API contract design, request validation, and MySQL persistence &mdash; with JUnit and Mockito unit tests ensuring service-level reliability.</li>
+                        <li>Contributed to microservice decomposition and inter-service communication design using REST principles, supporting a modular, independently deployable system architecture.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <h2 class="section-title reveal"><span class="section-number">03.</span> Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category reveal">
+                <div class="skill-category-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                </div>
+                <h3>Programming Languages</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Java</span>
+                    <span class="skill-tag">GoLang</span>
+                    <span class="skill-tag">C</span>
+                    <span class="skill-tag">SQL</span>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <div class="skill-category-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                </div>
+                <h3>GenAI Techniques</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">RAG</span>
+                    <span class="skill-tag">Prompt Engineering</span>
+                    <span class="skill-tag">Vector Search</span>
+                    <span class="skill-tag">Semantic Search</span>
+                    <span class="skill-tag">Hybrid Search</span>
+                    <span class="skill-tag">Embeddings</span>
+                    <span class="skill-tag">Agentic Workflows</span>
+                    <span class="skill-tag">Function Calling</span>
+                    <span class="skill-tag">Memory Management</span>
+                    <span class="skill-tag">Context Optimization</span>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <div class="skill-category-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                </div>
+                <h3>AI/ML Frameworks</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">LangChain</span>
+                    <span class="skill-tag">LangGraph</span>
+                    <span class="skill-tag">CrewAI</span>
+                    <span class="skill-tag">HuggingFace</span>
+                    <span class="skill-tag">TensorFlow</span>
+                    <span class="skill-tag">Ollama</span>
+                    <span class="skill-tag">Docling</span>
+                    <span class="skill-tag">LlamaParse</span>
+                    <span class="skill-tag">Instructor</span>
+                    <span class="skill-tag">NLTK</span>
+                    <span class="skill-tag">spaCy</span>
+                    <span class="skill-tag">Pandas</span>
+                    <span class="skill-tag">Polars</span>
+                    <span class="skill-tag">OpenCV</span>
+                    <span class="skill-tag">FastAPI</span>
+                    <span class="skill-tag">Django</span>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <div class="skill-category-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                </div>
+                <h3>Databases & Vector Stores</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">PostgreSQL (pgvector)</span>
+                    <span class="skill-tag">MySQL</span>
+                    <span class="skill-tag">MongoDB</span>
+                    <span class="skill-tag">ChromaDB</span>
+                    <span class="skill-tag">OpenSearch</span>
+                    <span class="skill-tag">Redis</span>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <div class="skill-category-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                </div>
+                <h3>APIs & Protocols</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">REST</span>
+                    <span class="skill-tag">gRPC</span>
+                    <span class="skill-tag">Protocol Buffers</span>
+                    <span class="skill-tag">OpenAPI / Swagger</span>
+                    <span class="skill-tag">Kafka</span>
+                    <span class="skill-tag">MQTT</span>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <div class="skill-category-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                </div>
+                <h3>Tools & Platforms</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Docker</span>
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">GitHub</span>
+                    <span class="skill-tag">Jira</span>
+                    <span class="skill-tag">VS Code</span>
+                    <span class="skill-tag">Postman</span>
+                    <span class="skill-tag">Anaconda</span>
+                    <span class="skill-tag">MCP</span>
+                    <span class="skill-tag">A2A Protocol</span>
+                    <span class="skill-tag">Copilot Studio</span>
+                </div>
+            </div>
+            <div class="skill-category reveal">
+                <div class="skill-category-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
+                </div>
+                <h3>Cloud Services</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">AWS Bedrock</span>
+                    <span class="skill-tag">Azure AI Services</span>
+                    <span class="skill-tag">Azure Blob Storage</span>
+                    <span class="skill-tag">Azure AI Search</span>
+                    <span class="skill-tag">GCP Vertex AI</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2 class="section-title reveal"><span class="section-number">04.</span> Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card reveal">
+                <div class="project-card-header">
+                    <div class="project-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/ashwanthkumar1007" target="_blank" rel="noopener" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <h3 class="project-title">AI-Powered PDF Generation Agent</h3>
+                <p class="project-description">
+                    Built an agentic LangGraph workflow with intent classification, structured document generation,
+                    and iterative editing capabilities. Implemented persistent memory architecture (short-term &amp; long-term)
+                    to retain user formatting preferences across sessions.
+                </p>
+                <div class="project-tech">
+                    <span>LangGraph</span>
+                    <span>Python</span>
+                    <span>Agent Core</span>
+                    <span>Memory Architecture</span>
+                </div>
+            </div>
+            <div class="project-card reveal">
+                <div class="project-card-header">
+                    <div class="project-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/ashwanthkumar1007" target="_blank" rel="noopener" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <h3 class="project-title">Interview Agent</h3>
+                <p class="project-description">
+                    AI-powered interview preparation assistant using FastAPI and CrewAI, integrated with Gradio
+                    for an interactive UI. Multi-agent workflow with Greeter, Planner, and Interview Coach agents
+                    delivering domain-specific questions and tailored feedback.
+                </p>
+                <div class="project-tech">
+                    <span>FastAPI</span>
+                    <span>CrewAI</span>
+                    <span>Gradio</span>
+                    <span>Multi-Agent</span>
+                </div>
+            </div>
+            <div class="project-card reveal">
+                <div class="project-card-header">
+                    <div class="project-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/ashwanthkumar1007" target="_blank" rel="noopener" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <h3 class="project-title">Agentic AI Knowledge Assistant</h3>
+                <p class="project-description">
+                    Autonomous knowledge assistant using LangGraph and ReAct with short-term in-session memory
+                    and long-term vector database storage. Automated summarization for context-window management,
+                    deployed via FastAPI.
+                </p>
+                <div class="project-tech">
+                    <span>LangGraph</span>
+                    <span>ReAct</span>
+                    <span>FastAPI</span>
+                    <span>Vector DB</span>
+                </div>
+            </div>
+            <div class="project-card reveal">
+                <div class="project-card-header">
+                    <div class="project-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/ashwanthkumar1007" target="_blank" rel="noopener" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <h3 class="project-title">Coffee Store Sales Prediction</h3>
+                <p class="project-description">
+                    Data analysis of sales, inventory, and stock-out trends across 27 products.
+                    Implemented predictive modeling using Random Forest, CNN, and LSTM for
+                    sales optimization and demand forecasting.
+                </p>
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Random Forest</span>
+                    <span>CNN</span>
+                    <span>LSTM</span>
+                </div>
+            </div>
+            <div class="project-card reveal">
+                <div class="project-card-header">
+                    <div class="project-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="3" y1="15" x2="21" y2="15"></line><line x1="9" y1="3" x2="9" y2="21"></line><line x1="15" y1="3" x2="15" y2="21"></line></svg>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/ashwanthkumar1007" target="_blank" rel="noopener" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                <h3 class="project-title">AI Sudoku Solver</h3>
+                <p class="project-description">
+                    Automatic Sudoku solver using OCR, deep learning, and OpenCV. Trained a digit
+                    recognition model on MNIST and implemented a Backtracking Algorithm for
+                    puzzle resolution.
+                </p>
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>OpenCV</span>
+                    <span>Deep Learning</span>
+                    <span>MNIST</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <h2 class="section-title reveal"><span class="section-number">05.</span> Education</h2>
+        <div class="education-grid">
+            <div class="education-card reveal">
+                <div class="education-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
+                </div>
+                <div class="education-details">
+                    <h3>M.S. in Computer Science</h3>
+                    <h4>California State University, Long Beach</h4>
+                    <div class="education-meta">
+                        <span>GPA: 3.5 / 4.0</span>
+                        <span>Aug 2022 &mdash; May 2024</span>
+                        <span>Long Beach, California</span>
+                    </div>
+                </div>
+            </div>
+            <div class="education-card reveal">
+                <div class="education-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path></svg>
+                </div>
+                <div class="education-details">
+                    <h3>B.E. in Computer Science &amp; Engineering</h3>
+                    <h4>Anna University</h4>
+                    <p class="education-note">Ranked #1 technical university in Tamil Nadu</p>
+                    <div class="education-meta">
+                        <span>GPA: 8.55 / 10.0</span>
+                        <span>2017 &mdash; 2021</span>
+                        <span>Chennai, India</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="section">
+        <h2 class="section-title reveal"><span class="section-number">06.</span> Certifications</h2>
+        <div class="certifications-grid">
+            <div class="cert-card reveal">
+                <div class="cert-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                </div>
+                <div class="cert-details">
+                    <h3>Deep Learning Specialization</h3>
+                    <p>Dr. Andrew Ng, Coursera</p>
+                </div>
+            </div>
+            <div class="cert-card reveal">
+                <div class="cert-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                </div>
+                <div class="cert-details">
+                    <h3>Computer Vision Basics</h3>
+                    <p>Junsong Yuan &amp; Radha Dasari, Coursera</p>
+                </div>
+            </div>
+            <div class="cert-card reveal">
+                <div class="cert-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                </div>
+                <div class="cert-details">
+                    <h3>Azure AI Fundamentals (AI-900)</h3>
+                    <p>Microsoft Certified</p>
+                </div>
+            </div>
+            <div class="cert-card reveal">
+                <div class="cert-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                </div>
+                <div class="cert-details">
+                    <h3>Introduction to LangGraph</h3>
+                    <p>LangChain Foundation</p>
+                </div>
+            </div>
+            <div class="cert-card reveal">
+                <div class="cert-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                </div>
+                <div class="cert-details">
+                    <h3>AWS Cloud Practitioner (CCP)</h3>
+                    <p>Amazon Web Services Certified</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2 class="section-title reveal"><span class="section-number">07.</span> Get In Touch</h2>
+        <div class="contact-intro reveal">
+            <p>
+                I'm currently open to new opportunities and collaborations. Whether you have a question,
+                a project idea, or just want to connect &mdash; my inbox is always open.
+            </p>
+        </div>
+        <div class="contact-content reveal">
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="formName" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="formEmail" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="formSubject" placeholder="Subject" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="formMessage" placeholder="Your Message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                    <div>
+                        <h4>Email</h4>
+                        <a href="mailto:toashwanth.a@gmail.com">toashwanth.a@gmail.com</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    <div>
+                        <h4>Location</h4>
+                        <p>Troy, Michigan</p>
+                    </div>
+                </div>
+                <div class="contact-socials">
+                    <a href="https://github.com/ashwanthkumar1007" target="_blank" rel="noopener" aria-label="GitHub" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    </a>
+                    <a href="https://linkedin.com/in/ashwanth-kumar-alagesan" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-link">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Designed &amp; Built by Ashwanth Kumar Alagesan</p>
+            <div class="footer-links">
+                <a href="https://github.com/ashwanthkumar1007" target="_blank" rel="noopener" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </a>
+                <a href="https://linkedin.com/in/ashwanth-kumar-alagesan" target="_blank" rel="noopener" aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
